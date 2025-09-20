@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Rooms - TAG GRAND HOTEL & RESTURANT - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">TAG GRAND HOTEL & RESTURANT</a>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="visually-hidden">Open Navigation Menu</span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rooms.html">Rooms</a>
+                        <ul class="dropdown-content">
+                            <li><a href="features.html#deluxe-queen">Deluxe Queen</a></li>
+                            <li><a href="features.html#ocean-suite">Ocean Suite</a></li>
+                            <li><a href="features.html#presidential-penthouse">Presidential Penthouse</a></li>
+                        </ul>
+                    </li>
+                  <li><a href="contact.html">Contact</a></li>
+                        <li><a href="food.html">Food Menu</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="rooms-showcase container">
+            <h1 class="page-title">Our Luxurious Rooms & Suites</h1>
+            <div class="room-grid">
+                <div class="room-card">
+                    <img src="https://img.freepik.com/free-photo/3d-rendering-beautiful-comtemporary-luxury-bedroom-suite-hotel-with-tv_105762-2058.jpg" alt="Deluxe Queen Room">
+                    <h3>Deluxe Queen Room</h3>
+                    <p class="price">₹5000 / night</p>
+                    <div class="card-buttons">
+                        <button class="btn book-btn" data-target="modal-deluxe-queen">Book Now</button>
+                        <a href="features.html#deluxe-queen" class="btn btn-secondary">View Features</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <img src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15182916/Sofitel-Dubai-Wafi-Luxury-Room-Bedroom-Skyline-View-Image1_WEB.jpg" alt="Ocean View Suite">
+                    <h3>Ocean View Suite</h3>
+                    <p class="price">₹10000 / night</p>
+                    <div class="card-buttons">
+                        <button class="btn book-btn" data-target="modal-ocean-suite">Book Now</button>
+                        <a href="features.html#ocean-suite" class="btn btn-secondary">View Features</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <img src="https://www.peerlesshotels.com/assets/images/PIK/Delux_Room_3.jpg" alt="Presidential Penthouse">
+                    <h3>Presidential Penthouse</h3>
+                    <p class="price">₹15000 / night</p>
+                    <div class="card-buttons">
+                        <button class="btn book-btn" data-target="modal-penthouse">Book Now</button>
+                        <a href="features.html#presidential-penthouse" class="btn btn-secondary">View Features</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Modals for Booking -->
+    <div class="modal" id="modal-deluxe-queen" data-original-price="5000">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-step details-step active">
+                <h2>Guest Details for Deluxe Queen</h2>
+                <form class="booking-form">
+                    <div class="form-group"><label for="name-dq">Full Name</label><input type="text" id="name-dq" required></div>
+                    <div class="form-group"><label for="mobile-dq">Mobile Number</label><input type="tel" id="mobile-dq" pattern="[6-9]\d{9}" title="Valid 10-digit mobile number" required></div>
+                    <div class="form-group"><label for="address-dq">Address</label><textarea id="address-dq" rows="2" required></textarea></div>
+                    <div class="form-group"><label for="aadhaar-dq">Aadhaar Number</label><input type="text" id="aadhaar-dq" pattern="\d{12}" title="Valid 12-digit Aadhaar number" required></div>
+                    <button type="submit" class="btn">Send OTP</button>
+                </form>
+            </div>
+            <div class="modal-step otp-step">
+                <h2>Verify Mobile Number</h2>
+                <p class="otp-message">An OTP has been sent.</p>
+                <form class="otp-form">
+                    <div class="form-group"><label for="otp-dq">Enter 4-Digit OTP</label><input type="text" id="otp-dq" pattern="\d{4}" required></div>
+                    <button type="submit" class="btn">Verify & Proceed</button>
+                    <button type="button" class="btn btn-secondary back-btn">← Back</button>
+                </form>
+            </div>
+            <div class="modal-step payment-step">
+                <h2>Pay for Deluxe Queen Room</h2>
+                <p id="price-text-deluxe-queen">Scan QR to pay ₹5000</p>
+                <div class="qr-code-container" id="qr-container-deluxe-queen"></div>
+                <div class="coupon-area">
+                    <input type="text" class="coupon-input" placeholder="Enter Coupon Code">
+                    <button class="btn btn-secondary apply-coupon-btn">Apply</button>
+                </div>
+                <p class="coupon-message"></p>
+            </div>
+        </div>
+    </div>
+     <div class="modal" id="modal-ocean-suite" data-original-price="10000">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-step details-step active">
+                <h2>Guest Details for Ocean Suite</h2>
+                <form class="booking-form">
+                    <div class="form-group"><label for="name-os">Full Name</label><input type="text" id="name-os" required></div>
+                    <div class="form-group"><label for="mobile-os">Mobile Number</label><input type="tel" id="mobile-os" pattern="[6-9]\d{9}" title="Valid 10-digit mobile number" required></div>
+                    <div class="form-group"><label for="address-os">Address</label><textarea id="address-os" rows="2" required></textarea></div>
+                    <div class="form-group"><label for="aadhaar-os">Aadhaar Number</label><input type="text" id="aadhaar-os" pattern="\d{12}" title="Valid 12-digit Aadhaar number" required></div>
+                    <button type="submit" class="btn">Send OTP</button>
+                </form>
+            </div>
+            <div class="modal-step otp-step">
+                <h2>Verify Mobile Number</h2><p class="otp-message">An OTP has been sent.</p>
+                <form class="otp-form">
+                    <div class="form-group"><label for="otp-os">Enter 4-Digit OTP</label><input type="text" id="otp-os" pattern="\d{4}" required></div>
+                    <button type="submit" class="btn">Verify & Proceed</button>
+                    <button type="button" class="btn btn-secondary back-btn">← Back</button>
+                </form>
+            </div>
+            <div class="modal-step payment-step">
+                <h2>Pay for Ocean View Suite</h2>
+                <p id="price-text-ocean-suite">Scan QR to pay ₹10000</p>
+                <div class="qr-code-container" id="qr-container-ocean-suite"></div>
+                <div class="coupon-area">
+                    <input type="text" class="coupon-input" placeholder="Enter Coupon Code">
+                    <button class="btn btn-secondary apply-coupon-btn">Apply</button>
+                </div>
+                <p class="coupon-message"></p>
+            </div>
+        </div>
+    </div>
+     <div class="modal" id="modal-penthouse" data-original-price="15000">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-step details-step active">
+                <h2>Guest Details for Presidential Penthouse</h2>
+                <form class="booking-form">
+                    <div class="form-group"><label for="name-ph">Full Name</label><input type="text" id="name-ph" required></div>
+                    <div class="form-group"><label for="mobile-ph">Mobile Number</label><input type="tel" id="mobile-ph" pattern="[6-9]\d{9}" title="Valid 10-digit mobile number" required></div>
+                    <div class="form-group"><label for="address-ph">Address</label><textarea id="address-ph" rows="2" required></textarea></div>
+                    <div class="form-group"><label for="aadhaar-ph">Aadhaar Number</label><input type="text" id="aadhaar-ph" pattern="\d{12}" title="Valid 12-digit Aadhaar number" required></div>
+                    <button type="submit" class="btn">Send OTP</button>
+                </form>
+            </div>
+            <div class="modal-step otp-step">
+                <h2>Verify Mobile Number</h2><p class="otp-message">An OTP has been sent.</p>
+                <form class="otp-form">
+                    <div class="form-group"><label for="otp-ph">Enter 4-Digit OTP</label><input type="text" id="otp-ph" pattern="\d{4}" required></div>
+                    <button type="submit" class="btn">Verify & Proceed</button>
+                    <button type="button" class="btn btn-secondary back-btn">← Back</button>
+                </form>
+            </div>
+            <div class="modal-step payment-step">
+                <h2>Pay for Presidential Penthouse</h2>
+                <p id="price-text-penthouse">Scan QR to pay ₹15000</p>
+                <div class="qr-code-container" id="qr-container-penthouse"></div>
+                <div class="coupon-area">
+                    <input type="text" class="coupon-input" placeholder="Enter Coupon Code">
+                    <button class="btn btn-secondary apply-coupon-btn">Apply</button>
+                </div>
+                <p class="coupon-message"></p>
+            </div>
+        </div>
+    </div>
+    <footer class="footer"><p>&copy; 2025 TAG Grand Hotel. All rights reserved.</p></footer>
+    <button id="chat-toggle-button">💬</button>
+    <div id="chat-widget" style="display: none;"><!-- Chat content --></div>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

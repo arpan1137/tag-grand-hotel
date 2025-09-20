@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAG GRAND HOTEL & RESTURANT - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">TAG GRAND HOTEL & RESTURANT</a>
+                
+                <!-- This is the hidden checkbox that powers the mobile menu -->
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                
+                <!-- This label is styled to look like the hamburger icon -->
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="visually-hidden">Open Navigation Menu</span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rooms.html">Rooms</a>
+                        <ul class="dropdown-content">
+                            <li><a href="features.html#deluxe-queen">Deluxe Queen</a></li>
+                            <li><a href="features.html#ocean-suite">Ocean Suite</a></li>
+                            <li><a href="features.html#presidential-penthouse">Presidential Penthouse</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                        <li><a href="food.html">Food Menu</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Experience Luxury & Comfort</h1>
+                <p>Your perfect getaway awaits at the finest hotel in the city.</p>
+                <a href="rooms.html" class="btn">Explore Our Rooms</a>
+            </div>
+        </section>
+        <section class="about container">
+            <h2>Welcome to TAG Grand Hotel</h2>
+            <p>Located in the heart of the city, <strong>TAG Grand Hotel</strong> offers an unparalleled experience of luxury, comfort, and world-class hospitality. Whether you're here for business or leisure, our elegant rooms, exquisite dining options, and state-of-the-art facilities will make your stay unforgettable.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2025 TAG Grand Hotel. All rights reserved.</p>
+    </footer>
+    <button id="chat-toggle-button">💬</button>
+    <div id="chat-widget" style="display: none;">
+        <div class="chat-header">
+            <h3>TAG Grand Assistant</h3>
+            <span class="close-chat">&times;</span>
+        </div>
+        <div id="chat-messages">
+            <div class="message bot">
+                Welcome to TAG Grand Hotel! Ask me about rooms, prices, or check-in times.
+            </div>
+        </div>
+        <form id="chat-input-form">
+            <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off" required>
+            <button type="submit">➤</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>

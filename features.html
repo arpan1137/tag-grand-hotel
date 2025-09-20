@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Features - TAG GRAND HOTEL & RESTURANT - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">TAG GRAND HOTEL & RESTURANT</a>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="visually-hidden">Open Navigation Menu</span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rooms.html">Rooms</a>
+                        <ul class="dropdown-content">
+                            <li><a href="features.html#deluxe-queen">Deluxe Queen</a></li>
+                            <li><a href="features.html#ocean-suite">Ocean Suite</a></li>
+                            <li><a href="features.html#presidential-penthouse">Presidential Penthouse</a></li>
+                        </ul>
+                    </li>
+                   <li><a href="contact.html">Contact</a></li>
+                        <li><a href="food.html">Food Menu</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <h1 class="page-title">Room Features & Amenities</h1>
+            <section id="deluxe-queen" class="feature-section">
+                <h2>Deluxe Queen Room</h2>
+                <div class="feature-content">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8GpZ1hSLfYYcM-txTowyJ-nfUMfSRq5Nxcg&s" alt="Deluxe Queen Room">
+                    <div>
+                        <ul>
+                            <li>🛏️ <strong>Bed:</strong> 1 Queen Bed</li>
+                            <li>👥 <strong>Occupancy:</strong> 2 Adults</li>
+                            <li>📏 <strong>Size:</strong> 25 sq m / 270 sq ft</li>
+                            <li>🚿 <strong>Bathroom:</strong> Walk-in Shower</li>
+                            <li>📶 <strong>Wi-Fi:</strong> Complimentary High-Speed Access</li>
+                            <li>☕ <strong>Extras:</strong> Coffee/Tea Maker, Mini-fridge</li>
+                        </ul>
+                        <a href="rooms.html" class="btn">Book This Room</a>
+                    </div>
+                </div>
+            </section>
+            <section id="ocean-suite" class="feature-section">
+                <h2>Ocean View Suite</h2>
+                <div class="feature-content">
+                    <img src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15182916/Sofitel-Dubai-Wafi-Luxury-Room-Bedroom-Skyline-View-Image1_WEB.jpg" alt="Ocean View Suite">
+                    <div>
+                        <ul>
+                            <li>🛏️ <strong>Bed:</strong> 1 King Bed</li>
+                            <li>👥 <strong>Occupancy:</strong> 2 Adults, 1 Child</li>
+                            <li>📏 <strong>Size:</strong> 50 sq m / 540 sq ft</li>
+                            <li>🌅 <strong>View:</strong> Private Balcony with Ocean View</li>
+                            <li>🛁 <strong>Bathroom:</strong> Bathtub and Rain Shower</li>
+                            <li>🛋️ <strong>Living:</strong> Separate Seating Area</li>
+                            <li>📶 <strong>Wi-Fi:</strong> Complimentary Premium Access</li>
+                        </ul>
+                        <a href="rooms.html" class="btn">Book This Room</a>
+                    </div>
+                </div>
+            </section>
+            <section id="presidential-penthouse" class="feature-section">
+                <h2>Presidential Penthouse</h2>
+                <div class="feature-content">
+                    <img src="https://www.peerlesshotels.com/assets/images/PIK/Delux_Room_3.jpg" alt="Presidential Penthouse">
+                    <div>
+                        <ul>
+                            <li>🛏️ <strong>Bed:</strong> 2 King Beds (2 Bedrooms)</li>
+                            <li>👥 <strong>Occupancy:</strong> 4 Adults, 2 Children</li>
+                            <li>📏 <strong>Size:</strong> 150 sq m / 1615 sq ft</li>
+                            <li>🏙️ <strong>View:</strong> Panoramic City View from Top Floor</li>
+                            <li>🛁 <strong>Bathroom:</strong> Jacuzzi Tub and Steam Shower</li>
+                            <li>🍽️ <strong>Dining:</strong> Private Kitchenette and Dining Area</li>
+                            <li>🤵 <strong>Service:</strong> 24/7 Butler Service</li>
+                        </ul>
+                        <a href="rooms.html" class="btn">Book This Room</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2025 TAG Grand Hotel. All rights reserved.</p>
+    </footer>
+    <button id="chat-toggle-button">💬</button>
+    <div id="chat-widget" style="display: none;">
+        <div class="chat-header">
+            <h3>TAG Grand Assistant</h3>
+            <span class="close-chat">&times;</span>
+        </div>
+        <div id="chat-messages">
+            <div class="message bot">Welcome! How can I help?</div>
+        </div>
+        <form id="chat-input-form">
+            <input type="text" id="chat-input" placeholder="Type..." required>
+            <button type="submit">➤</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Get the specific room ID from the URL (e.g., #deluxe-queen)
+        const roomHash = window.location.hash;
+
+        // This code only runs if a specific room ID is in the URL
+        if (roomHash) {
+            // Select all the room feature sections
+            const allSections = document.querySelectorAll('.feature-section');
+
+            // Loop through and hide every section
+            allSections.forEach(section => {
+                section.style.display = 'none';
+            });
+
+            // Now, find the one section that matches the ID from the URL and show it
+            // The roomHash (e.g., '#deluxe-queen') is a valid selector for an element's ID
+            const targetSection = document.querySelector(roomHash);
+            
+            if (targetSection) {
+                targetSection.style.display = 'block'; // Make the target section visible
+            }
+        }
+    });
+</script>
+
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TAG GRAND HOTEL & RESTURANT - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">TAG GRAND HOTEL & RESTURANT</a>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="visually-hidden">Open Navigation Menu</span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rooms.html">Rooms</a>
+                        <ul class="dropdown-content">
+                            <li><a href="features.html#deluxe-queen">Deluxe Queen</a></li>
+                            <li><a href="features.html#ocean-suite">Ocean Suite</a></li>
+                            <li><a href="features.html#presidential-penthouse">Presidential Penthouse</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                        <li><a href="food.html">Food Menu</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-info container">
+            <h1 class="page-title">Get In Touch</h1>
+            <p>We would love to hear from you. Please reach out with any questions or for reservation inquiries.</p>
+            <div class="contact-details">
+                <p><strong>Address:</strong> DUBRAJPUR</p>
+                <p><strong>Phone:</strong> <a href="tel:+919614666861">+91 9614666861</a></p>
+                <p><strong>Email:</strong> <a href="mailto:arpanrooj1000@gmail.com">arpanrooj1000@gmail.com</a></p>
+            </div>
+        </section>
+        <section class="contact-form-section container">
+            <h2>Send Us a Message</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+        <section class="map-section container">
+            <h2>Our Location</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58510.9069591637!2d87.3688194!3d23.7997218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f7a43387107e3b%3A0x4466b4d8d85a!2sDubrajpur%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1726766181977!5m2!1sen!2sin" 
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2025 TAG Grand Hotel. All rights reserved.</p>
+    </footer>
+    <button id="chat-toggle-button">💬</button>
+    <div id="chat-widget" style="display: none;">
+        <div class="chat-header">
+            <h3>TAG Grand Assistant</h3>
+            <span class="close-chat">&times;</span>
+        </div>
+        <div id="chat-messages">
+            <div class="message bot">Welcome! How can I help?</div>
+        </div>
+        <form id="chat-input-form">
+            <input type="text" id="chat-input" placeholder="Type..." required>
+            <button type="submit">➤</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

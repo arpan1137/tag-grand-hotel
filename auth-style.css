@@ -1,0 +1,107 @@
+/* --- Styles for Login & Register Pages --- */
+:root {
+    /* Inheriting colors from your main style.css */
+    --primary-color: #2c3e50;
+    --secondary-color: #c59d5f;
+    --text-color: #333;
+    --bg-color: #f8f9fa;
+    --white-color: #ffffff;
+    --error-color: #e74c3c;
+    --success-color: #2ecc71;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    /* Uses the same background as your hero section for consistency */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.form-container {
+    background-color: var(--white-color);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 20px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.toggle-link, .home-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    display: block;
+}
+
+.toggle-link a {
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+.toggle-link a:hover {
+    text-decoration: underline;
+}
+
+.home-link {
+    color: var(--primary-color);
+    font-weight: 500;
+    text-decoration: none;
+}
+.home-link:hover {
+    text-decoration: underline;
+}
+
+#message-area {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+.message-success {
+    color: var(--success-color);
+}
+
+.message-error {
+    color: var(--error-color);
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu - TAG GRAND HOTEL & RESTURANT - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">TAG Grand</a>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="visually-hidden">Open Navigation Menu</span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rooms.html">Rooms</a>
+                        <ul class="dropdown-content">
+                            <li><a href="features.html#deluxe-queen">Deluxe Queen</a></li>
+                            <li><a href="features.html#ocean-suite">Ocean Suite</a></li>
+                            <li><a href="features.html#presidential-penthouse">Presidential Penthouse</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="food.html">Food Menu</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Our Restaurant Menu</h1>
+            
+            <div class="food-menu-container">
+                <div class="menu-items-grid">
+                    <section class="menu-category">
+                        <h2>Appetizers</h2>
+                        <div class="menu-item">
+                            <img src="https://orders.popskitchen.in/storage/2024/09/image-358.png" alt="Paneer Tikka">
+                            <h3>Paneer Tikka</h3>
+                            <p class="description">Marinated cottage cheese grilled to perfection.</p>
+                            <p class="price">₹350</p>
+                            <button class="btn add-to-cart-btn" data-name="Paneer Tikka" data-price="350">Add to Order</button>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://thumbs.dreamstime.com/b/samosa-platter-tamarind-mint-chutneys-created-generative-ai-samosa-platter-tamarind-mint-chutneys-304095408.jpg" alt="Samosa Platter">
+                            <h3>Samosa Platter</h3>
+                            <p class="description">Crispy pastries filled with spiced potatoes and peas.</p>
+                            <p class="price">₹200</p>
+                            <button class="btn add-to-cart-btn" data-name="Samosa Platter" data-price="200">Add to Order</button>
+                        </div>
+                    </section>
+                    
+                    <section class="menu-category">
+                        <h2>Main Course</h2>
+                        <div class="menu-item">
+                            <img src="https://niksharmacooks.com/wp-content/uploads/2022/11/ButterChickenDSC_5611.jpg" alt="Butter Chicken">
+                            <h3>Butter Chicken</h3>
+                            <p class="description">Creamy tomato-based curry with tender chicken pieces.</p>
+                            <p class="price">₹550</p>
+                            <button class="btn add-to-cart-btn" data-name="Butter Chicken" data-price="550">Add to Order</button>
+                        </div>
+                         <div class="menu-item">
+                            <img src="https://mrprabhu.in/uploads/products/250--1736799568.jpg" alt="Shahi Paneer">
+                            <h3>Shahi Paneer</h3>
+                            <p class="description">Rich and creamy gravy with soft paneer cubes.</p>
+                            <p class="price">₹480</p>
+                            <button class="btn add-to-cart-btn" data-name="Shahi Paneer" data-price="480">Add to Order</button>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="cart-sidebar">
+                    <h2>Your Order</h2>
+                    <div id="cart-items-container">
+                        </div>
+                    <div class="cart-total">
+                        <strong>Total:</strong> <span id="cart-total-price">₹0</span>
+                    </div>
+                    <button id="place-order-btn" class="btn">Place Order</button>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="food-payment-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Complete Your Payment</h2>
+            
+            <div class="order-summary">
+                <h4>Your Order:</h4>
+                <ul id="order-summary-list">
+                    </ul>
+            </div>
+
+            <p id="payment-modal-price">Scan the QR code to pay</p>
+            
+            <div class="qr-code-container" id="qr-container-food-order"></div>
+            
+            <p><small>Your order is confirmed upon successful payment.</small></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 TAG Grand Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
